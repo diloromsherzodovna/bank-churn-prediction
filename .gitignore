@@ -1,0 +1,9 @@
+# Ma'lumot fayllari (musobaqa qoidalari tufayli repozitoriyga qo'shilmaydi)
+data/*.csv
+data/*.zip
+
+# CatBoost va Jupyter yordamchi fayllar
+catboost_info/
+.ipynb_checkpoints/
+__pycache__/
+.venv/

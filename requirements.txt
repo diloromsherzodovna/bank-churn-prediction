@@ -1,0 +1,12 @@
+# Sinab ko'rilgan versiyalar: Python 3.12, pandas 3.0, numpy 2.5, scikit-learn 1.9,
+# lightgbm 4.7, xgboost 3.4, catboost 1.2, scipy 1.18, matplotlib 3.11, seaborn 0.13
+pandas
+numpy
+scipy
+scikit-learn
+lightgbm
+xgboost
+catboost
+matplotlib
+seaborn
+jupyter

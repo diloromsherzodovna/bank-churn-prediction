@@ -45,11 +45,11 @@ Ma'lumot fayllari musobaqa qoidalari tufayli repozitoriyga qo'shilmagan. Ularni 
 
 ## Ishga tushirish
 
-
+```
 git clone https://github.com/diloromsherzodovna/bank-churn-prediction.git
 cd bank-churn-prediction
 pip install -r requirements.txt
 jupyter notebook bank_churn_prediction.ipynb
-
+```
 
 Kod AI yordamchi (Claude) ko'magida tayyorlangan. Muallif uni o'quv maqsadida o'rganmoqda va rivojlantirmoqda.

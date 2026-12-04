@@ -22,7 +22,7 @@ Bank mijozi bankni tark etadimi (`Exited = 1`) yoki yo'qmi (`Exited = 0`) — eh
 
 Ma'lumot fayllari musobaqa qoidalari tufayli repozitoriyga qo'shilmagan. Ularni Kaggle'dan yuklab olib `data/` papkasiga joylang (batafsil: `data/README.md`).
 
-- Musobaqa: [Kaggle musobaqa linkini shu yerga qo'ying]
+- Musobaqa: https://www.kaggle.com/competitions/binaryclassificationwithabankchurndataset
 - Kaggle notebook: https://www.kaggle.com/code/sherzodovna12/bank-customer-churn-prediction
 
 ## Usul
@@ -45,20 +45,11 @@ Ma'lumot fayllari musobaqa qoidalari tufayli repozitoriyga qo'shilmagan. Ularni 
 
 ## Ishga tushirish
 
-**Variant 1 — Kaggle'da.** Notebook'ni Kaggle'ga import qiling, **Add Input** orqali musobaqani ulang va **Run All** bosing. Kod `/kaggle/input` ichidan fayllarni o'zi topadi.
 
-**Variant 2 — o'z kompyuteringizda.**
-```bash
-git clone <repozitoriy-linki>
-cd <repozitoriy-papkasi>
+git clone https://github.com/diloromsherzodovna/bank-churn-prediction.git
+cd bank-churn-prediction
 pip install -r requirements.txt
-# train.csv, test.csv, sample_submission.csv ni data/ papkasiga joylang
 jupyter notebook bank_churn_prediction.ipynb
-```
-Notebook `data/` papkasidagi fayllarni o'zi topadi, yo'lni qo'lda o'zgartirish shart emas.
 
-## Muallif
-
-[Ismingiz] · Kaggle: [kaggle-username] · GitHub: [github-username]
 
 Kod AI yordamchi (Claude) ko'magida tayyorlangan. Muallif uni o'quv maqsadida o'rganmoqda va rivojlantirmoqda.
